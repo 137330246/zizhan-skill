@@ -1,0 +1,21 @@
+{
+  "name": "zizhan-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "紫占 · 紫微斗数随机起盘与六类问事",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "npm run build && node --test"
+  },
+  "dependencies": {
+    "iztro": "2.7.1",
+    "lunar-typescript": "1.8.6"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

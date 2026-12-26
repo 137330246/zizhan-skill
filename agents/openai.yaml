@@ -1,0 +1,4 @@
+interface:
+  display_name: "紫占 · 紫微斗数问事"
+  short_description: "先确认一件事，再随机起盘，分清问的是谁、哪一步、什么期限。"
+  default_prompt: "请用 $zizhan-skill 问这周能否收到书面录用通知，先和我确认占题。"
