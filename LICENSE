@@ -1,0 +1,89 @@
+Zi Zhan Source-Available License 1.0
+LicenseRef-ZiZhan-NoClaude-1.0
+
+Copyright (c) 2026 137330246 and the Zi Zhan contributors
+
+This is a custom license inspired by the permission structure of MIT.
+It is not the MIT License. Use with Claude is excluded.
+
+1. What this license covers
+
+"Covered Material" means the copyrightable portions of the Zi Zhan Skill
+released under this license, including its code, instructions, prompts,
+rules, data files, documentation, and examples, as well as those portions
+when included in a copy, translation, adaptation, bundle, or derivative.
+
+"Claude" means the Claude family of AI models developed by Anthropic, in
+any version or deployment, and applications or agents marketed by Anthropic
+under the Claude name, including Claude Code. A model remains covered by
+this definition if it is fine-tuned, hosted by another provider, renamed,
+or accessed through an intermediary. A service that offers multiple models
+is not itself Claude merely because it offers Claude as an option.
+
+2. Grant
+
+Subject to all conditions below, each rights holder grants any recipient
+a worldwide, non-exclusive, royalty-free license to use, run, copy, change,
+translate, combine, publish, share, sell, and sublicense the Covered
+Material, for private, educational, research, or commercial purposes, and
+to allow others to do the same subject to this license.
+
+3. No Claude use
+
+No permission is granted to use the Covered Material with, through, or
+for Claude. As a condition of the grant, you must not, directly or through
+another person, agent, service, or intermediary:
+
+  a. install, load, enable, execute, or invoke the Covered Material as a
+     skill, tool, plugin, instruction set, or other resource for Claude;
+
+  b. submit or otherwise supply the Covered Material to Claude for
+     processing, including reading, analysis, translation, modification,
+     code review, retrieval, generation, or execution;
+
+  c. give Claude access to the Covered Material or its functionality as a
+     callable resource, including via an API, MCP server, proxy, wrapper,
+     model router, or automated workflow; or
+
+  d. use the Covered Material to train, fine-tune, distill into, evaluate,
+     benchmark, test, or improve Claude, or include it in a dataset for
+     any of those purposes.
+
+These conditions apply even to private, noncommercial, and research uses.
+Changing the name, format, packaging, or interface does not remove them.
+In a multi-model environment you may use other models if Claude is not
+given the Covered Material or access to it as a tool and does not take
+part in processing it. Public distribution under section 4 does not, by
+itself, constitute supplying the work to Claude or enabling it as a tool.
+
+4. Copies and redistribution
+
+Every distributed copy or substantial portion of the Covered Material,
+including one incorporated into a modified or compiled work, must carry
+the copyright notice and this complete license. Keep the Claude exclusion
+intact and make it available to recipients with the distribution. No
+sublicense or additional terms may authorize an excluded use of the
+Covered Material. You may license your separate contributions under terms
+of your choice to the extent they do not override these conditions.
+
+5. Boundaries
+
+Separately licensed third-party components, including iztro, remain
+subject to their own terms. This license does not restrict independent
+implementations, uncopyrightable ideas, methods or facts, users' own
+questions, or ordinary results that do not reproduce Covered Material.
+It does not limit rights available independently under applicable law
+or a separate grant, including rights granted directly under the hosting
+platform's terms. No trademark rights or endorsement are granted.
+
+6. Warranty and liability
+
+To the fullest extent allowed by law, the Covered Material is provided
+as is, without any express or implied warranty, including warranties of
+merchantability, suitability for a particular purpose, non-infringement,
+accuracy, or predictive reliability. To the same extent, the authors and
+rights holders accept no liability for claims, losses, or damages arising
+from the Covered Material or its use, whether in contract, tort, or
+otherwise.
+
+If translations differ, this English text controls.
